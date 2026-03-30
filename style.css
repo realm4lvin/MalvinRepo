@@ -1,0 +1,28 @@
+.{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.card1{
+    background-color: rgb(255, 255, 255);
+    
+    width: 400px;
+    height: 200px;
+  
+    text-align: center;
+    margin: auto;
+    margin-top: 100px;
+}
+.btn1{
+    background-color: white;
+    color: black;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    hover: {
+        background-color: rgb(255, 255, 255);
+        color: white;
+    }
+}
